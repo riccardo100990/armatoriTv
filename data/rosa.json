@@ -1,7 +1,7 @@
 {
   "Luca Mastrobattista": {
     "goals": 0,
-    "assist": 1,
+    "assist": 2,
     "ammonizioni": 0,
     "espulsioni": 0,
     "clean_sheet": 0,
@@ -40,12 +40,12 @@
     "team": ""
   },
   "Vasco Iacoveli": {
-    "goals": 0,
+    "goals": 1,
     "assist": 1,
     "ammonizioni": 3,
     "espulsioni": 0,
     "clean_sheet": 0,
-    "mvp_armatori_tv": 1,
+    "mvp_armatori_tv": 2,
     "ruolo": "C",
     "team": ""
   },
@@ -71,7 +71,7 @@
   },
   "Gianluigi Piccione": {
     "goals": 6,
-    "assist": 1,
+    "assist": 2,
     "ammonizioni": 1,
     "espulsioni": 0,
     "clean_sheet": 0,
@@ -160,7 +160,7 @@
     "team": ""
   },
   "Vincenzo Speranza": {
-    "goals": 0,
+    "goals": 1,
     "assist": 0,
     "ammonizioni": 2,
     "espulsioni": 0,
@@ -220,9 +220,9 @@
     "team": ""
   },
   "Pasquale Antonio Tribuzio": {
-    "goals": 0,
+    "goals": 1,
     "assist": 0,
-    "ammonizioni": 0,
+    "ammonizioni": 1,
     "espulsioni": 0,
     "clean_sheet": 0,
     "mvp_armatori_tv": 1,

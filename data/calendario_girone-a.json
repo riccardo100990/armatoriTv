@@ -4,16 +4,6 @@
   "aggiornato_al": "2026-11-22T20:09:16.930765Z",
   "upcoming": [
     {
-      "giornata": "9",
-      "casa": "ASD Felcese FC",
-      "trasferta": "Amatori Lenola 2023",
-      "data": "28/11/2026 · 14:45",
-      "campo": "Villa S.Lucia",
-      "status": "In programma",
-      "risultato": "In programma",
-      "url": "https://www.amatoricassino.it/partita/1614"
-    },
-    {
       "giornata": "10",
       "casa": "Amatori Lenola 2023",
       "trasferta": "Real Galluccio",
@@ -159,6 +149,17 @@
       "status": "Finale",
       "risultato": "2 - 1",
       "url": "https://www.amatoricassino.it/partita/1596"
+    },
+    {
+      "giornata": "9",
+      "casa": "ASD Felcese FC",
+      "trasferta": "Amatori Lenola 2023",
+      "data": "28/11/2026 · 14:45",
+      "campo": "Villa S.Lucia",
+      "status": "In programma",
+      "risultato": "2 - 3",
+      "url": "https://www.amatoricassino.it/partita/1614",
+      "bonus_updated": true
     }
   ]
 }
