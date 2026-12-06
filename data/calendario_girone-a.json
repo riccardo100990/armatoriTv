@@ -4,16 +4,6 @@
   "aggiornato_al": "2026-11-29T21:09:53.421333Z",
   "upcoming": [
     {
-      "giornata": "10",
-      "casa": "Amatori Lenola 2023",
-      "trasferta": "Real Galluccio",
-      "data": "05/12/2026 · 14:45",
-      "campo": "Lenola",
-      "status": "In programma",
-      "risultato": "In programma",
-      "url": "https://www.amatoricassino.it/partita/1633"
-    },
-    {
       "giornata": "11",
       "casa": "Amatori Lenola 2023",
       "trasferta": "FC Castelforte Amatori",
@@ -159,6 +149,17 @@
       "status": "Finale",
       "risultato": "2 - 3",
       "url": "https://www.amatoricassino.it/partita/1614",
+      "bonus_updated": true
+    },
+    {
+      "giornata": "10",
+      "casa": "Amatori Lenola 2023",
+      "trasferta": "Real Galluccio",
+      "data": "05/12/2026 · 14:45",
+      "campo": "Lenola",
+      "status": "In programma",
+      "risultato": "3 - 1",
+      "url": "https://www.amatoricassino.it/partita/1633",
       "bonus_updated": true
     }
   ]

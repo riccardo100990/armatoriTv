@@ -70,7 +70,7 @@
     "team": ""
   },
   "Gianluigi Piccione": {
-    "goals": 6,
+    "goals": 8,
     "assist": 2,
     "ammonizioni": 1,
     "espulsioni": 0,
@@ -90,8 +90,8 @@
     "team": "prof"
   },
   "Alex Grossi": {
-    "goals": 3,
-    "assist": 0,
+    "goals": 4,
+    "assist": 1,
     "ammonizioni": 1,
     "espulsioni": 0,
     "clean_sheet": 0,
@@ -111,7 +111,7 @@
   },
   "Luigi Quinto": {
     "goals": 0,
-    "assist": 0,
+    "assist": 1,
     "ammonizioni": 0,
     "espulsioni": 0,
     "clean_sheet": 0,
@@ -125,7 +125,7 @@
     "ammonizioni": 0,
     "espulsioni": 0,
     "clean_sheet": 0,
-    "mvp_armatori_tv": 0,
+    "mvp_armatori_tv": 1,
     "ruolo": "D",
     "team": "prof"
   },
@@ -182,7 +182,7 @@
   "Mauro Capodiferro": {
     "goals": 0,
     "assist": 0,
-    "ammonizioni": 0,
+    "ammonizioni": 1,
     "espulsioni": 0,
     "clean_sheet": 0,
     "mvp_armatori_tv": 1,
@@ -221,7 +221,7 @@
   },
   "Pasquale Antonio Tribuzio": {
     "goals": 1,
-    "assist": 0,
+    "assist": 1,
     "ammonizioni": 1,
     "espulsioni": 0,
     "clean_sheet": 0,
