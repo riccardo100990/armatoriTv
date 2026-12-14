@@ -1,18 +1,8 @@
 {
   "team": "Amatori Lenola 2023",
   "girone": "A",
-  "aggiornato_al": "2026-12-06T21:05:51.009771Z",
+  "aggiornato_al": "2026-12-14T04:08:53.188343Z",
   "upcoming": [
-    {
-      "giornata": "11",
-      "casa": "Amatori Lenola 2023",
-      "trasferta": "FC Castelforte Amatori",
-      "data": "12/12/2026 · 14:45",
-      "campo": "Lenola",
-      "status": "In programma",
-      "risultato": "In programma",
-      "url": "https://www.amatoricassino.it/partita/1645"
-    },
     {
       "giornata": "12",
       "casa": "AC Castelnovese",
@@ -161,6 +151,16 @@
       "risultato": "3 - 1",
       "url": "https://www.amatoricassino.it/partita/1633",
       "bonus_updated": true
+    },
+    {
+      "giornata": "11",
+      "casa": "Amatori Lenola 2023",
+      "trasferta": "FC Castelforte Amatori",
+      "data": "12/12/2026 · 14:45",
+      "campo": "Lenola",
+      "status": "Finale",
+      "risultato": "5 - 1",
+      "url": "https://www.amatoricassino.it/partita/1645"
     }
   ]
 }
